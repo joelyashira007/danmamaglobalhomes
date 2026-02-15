@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Amama Global Homes</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="./image/cropped-logo-w.png" alt="logo"/></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <div class="dropdown">
+          <a href="services.html" class="dropdown-toggle">Services</a>
+          <div class="dropdown-menu">
+            <a href="services.html#real-estate">Real Estate</a>
+            <a href="services.html#construction">Building Construction</a>
+            <a href="services.html#facility">Facility Management</a>
+            <a href="services.html#sales">Sales & Estate Management</a>
+            <a href="services.html#interior">Interior Design</a>
+            <a href="services.html#fb">Financing & Brokerage</a>
+            <a href="services.html#solar">Solar Installations</a>
+          </div>
+        </div>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>Contact Us</h1>
+    <p class="section-lead">Share your queries or follow us on social media. Please provide your social handles and we'll plug them in.</p>
+
+    <section class="contact-grid">
+      <div class="contact-card">
+        <h2>Get in touch</h2>
+        <form id="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+
+      <div class="social-card">
+        <h2>Social & Contact</h2>
+        <ul class="social-list">
+          <li><strong>Facebook:</strong> Danmama Global properties Nigeria limited</li>
+          <li><strong>Instagram:</strong> @es_agumdia</li>
+          <li><strong>Email:</strong> <a href="mailto:info@danmamaproperties.com">info@danmamaproperties.com</a></li>
+          <li><strong>Phone:</strong> <a href="tel:+2349136111099">09136111099</a></li>
+          <li><strong>Phone:</strong> <a href="tel:+2347063108131">07063108131</a></li>
+        </ul>
+
+        <h3>Office Address</h3>
+        <address>
+          Suite 1, Bagaje Plaza<br />
+          Off Second Avenue, Gwarimpa<br />
+          Abuja, Nigeria
+        </address>
+
+        <div class="map-frame small">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.5763701692644!2d7.039999!3d9.077477!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104b6e9e0f0f0f0f%3A0x0!2sBagaje%20Plaza%2C%20Gwarimpa%2C%20Abuja!5e0!3m2!1sen!2sng!4v1613000000000" width="600" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year-contact"></span> Amama Global Properties Nigeria Limited.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
